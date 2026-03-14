@@ -1,0 +1,47 @@
+.notification-block{
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0px;
+    width: 300px;
+    height: 70px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 0, 0, 0.575);
+    border: 3px red solid;
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+.notification-text{
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: 'Comfortaa';
+}
+.notification-block.animate{
+    animation: fadeIn 0.2s ease-in forwards;
+}
+.notification-block.hide{
+    animation: fadeOut 0.2s ease-in forwards;
+}
+@keyframes fadeIn {
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 130;
+    }
+}
+
+@keyframes fadeOut {
+    0%{
+        top: 130;
+    }
+    100%{
+        top: 0;
+        opacity: 0;
+        display: none;
+    }
+}

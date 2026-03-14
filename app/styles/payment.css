@@ -1,0 +1,132 @@
+p{
+    font-family: 'Comfortaa';
+}
+.payment-container{
+    margin-top: 30px;
+    max-width: 1500px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.payment-block{
+    padding: 30px;
+    width: 100%;
+    height: calc(100vh - 130px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px;
+    background-color: var(--block-color);
+    border-radius: var(--border-radius);
+}
+.payment-info{
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    letter-spacing: 1px;
+}
+.divider{
+    width: 60%;
+    border: 0.5px #647ef1 solid;
+}
+.payment-methods-block{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px;
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+}
+.payment-options{
+    
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+}
+.payment-method{
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--border-radius);
+    border: 1px rgb(156, 156, 156) solid;
+    box-sizing: border-box;
+    
+}
+input[type="radio"]:checked + .payment-method{
+    border: 3px #647ef1 solid;
+}
+.payment-btn{
+    width: 60%;
+    height: 80px;
+    border: none;
+    border-radius:var(--border-radius);
+    color: white;
+    font-size: 24px;
+    background-color: rgb(197, 197, 197);
+    font-family: Comfortaa;
+    cursor: pointer;
+}
+.payment-btn.active{
+    background-color: #647ef1;
+}
+.modalWindowWrapper{
+    display: none;
+}
+.modalWindowWrapper.visible{
+    z-index: 100;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.411);
+}
+.modalWindow-block{
+    padding: 15px;
+    height: 500px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--block-color);
+    border-radius: var(--border-radius);
+    border: 1px grey solid;
+}
+.modalWindow-btn{
+    width: 100%;
+    height: 80px;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: #647ef1;
+    color: white;
+    font-family: 'Comfortaa';
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media (max-width:700px) {
+    .payment-options{
+        column-gap: 10px;
+    }
+    .payment-method{
+        padding: 10px;
+        min-width: 35%;
+        width: 40%;
+        height: 150px;
+        font-size: 12px;
+        text-align: center;
+    }
+}

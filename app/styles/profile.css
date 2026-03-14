@@ -1,0 +1,32 @@
+.logOut-link{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+.profile-container{
+    margin-top: 30px;
+    max-width: 1500px;
+    width: 100%;
+    min-height: calc(100vh - 130px);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-color:transparent;
+    border-radius: var(--border-radius);
+}
+
+.profile-block{
+    padding: 15px;
+    border-radius: var(--border-radius);
+    background-color: white;
+}
+.profile-logOut-btn{
+    width: 100%;
+    height: 30px;
+    background-color: rgb(236, 66, 66);
+    border:2px brown solid;
+    border-radius: var(--border-radius);
+    
+    font-family: 'Comfortaa';
+}
